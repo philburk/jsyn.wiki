@@ -1,6 +1,6 @@
 # History of JSyn
 
-Was started in 1996 by Phil Burk while at 3DO. The original version had native 'C' code for the synthesis engine and the audio interface. The Java API was a fairly thin layer on top. 3DO granted the JSyn copyrights to Phil Burk.
+JSyn was started in 1996 by Phil Burk while at 3DO. The original version had native 'C' code for the synthesis engine and the audio interface. The Java API was a fairly thin layer on top. 3DO granted the JSyn copyrights to Phil Burk.
 
 Robert Marsanyi used JSyn for modelling the synthesis units in the MX game console DSP designed at Cagent.
 
